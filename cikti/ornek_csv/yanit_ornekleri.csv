@@ -1,0 +1,363 @@
+ornek_id,metin,niyet,kalip_no
+1,Evet,ONAY,1
+2,evet,ONAY,1
+3,Evet.,ONAY,1
+4,"Merhaba, evet",ONAY,1
+5,"Evet, kolay gelsin",ONAY,1
+6,Evet geleceğim,ONAY,2
+7,evet geleceğim,ONAY,2
+8,Evet geleceğim.,ONAY,2
+9,"Merhaba, evet geleceğim",ONAY,2
+10,"Evet geleceğim, kolay gelsin",ONAY,2
+11,evet gelecegim,ONAY,2
+12,Geleceğim,ONAY,3
+13,geleceğim,ONAY,3
+14,Geleceğim.,ONAY,3
+15,"Merhaba, geleceğim",ONAY,3
+16,"Geleceğim, kolay gelsin",ONAY,3
+17,gelecegim,ONAY,3
+18,Tamam,ONAY,4
+19,tamam,ONAY,4
+20,Tamam.,ONAY,4
+21,"Merhaba, tamam",ONAY,4
+22,"Tamam, kolay gelsin",ONAY,4
+23,Tamamdır gelirim,ONAY,5
+24,tamamdır gelirim,ONAY,5
+25,Tamamdır gelirim.,ONAY,5
+26,"Merhaba, tamamdır gelirim",ONAY,5
+27,"Tamamdır gelirim, kolay gelsin",ONAY,5
+28,tamamdir gelirim,ONAY,5
+29,Onaylıyorum,ONAY,6
+30,onaylıyorum,ONAY,6
+31,Onaylıyorum.,ONAY,6
+32,"Merhaba, onaylıyorum",ONAY,6
+33,"Onaylıyorum, kolay gelsin",ONAY,6
+34,onayliyorum,ONAY,6
+35,"Evet, orada olacağım",ONAY,7
+36,"evet, orada olacağım",ONAY,7
+37,"Evet, orada olacağım.",ONAY,7
+38,"Merhaba, evet, orada olacağım",ONAY,7
+39,"Evet, orada olacağım, kolay gelsin",ONAY,7
+40,"evet, orada olacagim",ONAY,7
+41,Olur,ONAY,8
+42,olur,ONAY,8
+43,Olur.,ONAY,8
+44,"Merhaba, olur",ONAY,8
+45,"Olur, kolay gelsin",ONAY,8
+46,Gelirim,ONAY,9
+47,gelirim,ONAY,9
+48,Gelirim.,ONAY,9
+49,"Merhaba, gelirim",ONAY,9
+50,"Gelirim, kolay gelsin",ONAY,9
+51,Evet teşekkürler,ONAY,10
+52,evet teşekkürler,ONAY,10
+53,Evet teşekkürler.,ONAY,10
+54,"Merhaba, evet teşekkürler",ONAY,10
+55,"Evet teşekkürler, kolay gelsin",ONAY,10
+56,evet tesekkurler,ONAY,10
+57,Kesinlikle geleceğim,ONAY,11
+58,kesinlikle geleceğim,ONAY,11
+59,Kesinlikle geleceğim.,ONAY,11
+60,"Merhaba, kesinlikle geleceğim",ONAY,11
+61,"Kesinlikle geleceğim, kolay gelsin",ONAY,11
+62,kesinlikle gelecegim,ONAY,11
+63,Evet hocam,ONAY,12
+64,evet hocam,ONAY,12
+65,Evet hocam.,ONAY,12
+66,"Merhaba, evet hocam",ONAY,12
+67,"Evet hocam, kolay gelsin",ONAY,12
+68,Geliyorum,ONAY,13
+69,geliyorum,ONAY,13
+70,Geliyorum.,ONAY,13
+71,"Merhaba, geliyorum",ONAY,13
+72,"Geliyorum, kolay gelsin",ONAY,13
+73,Tamam oradayım,ONAY,14
+74,tamam oradayım,ONAY,14
+75,Tamam oradayım.,ONAY,14
+76,"Merhaba, tamam oradayım",ONAY,14
+77,"Tamam oradayım, kolay gelsin",ONAY,14
+78,tamam oradayim,ONAY,14
+79,Randevuma geleceğim,ONAY,15
+80,randevuma geleceğim,ONAY,15
+81,Randevuma geleceğim.,ONAY,15
+82,"Merhaba, randevuma geleceğim",ONAY,15
+83,"Randevuma geleceğim, kolay gelsin",ONAY,15
+84,randevuma gelecegim,ONAY,15
+85,Evet onaylıyorum,ONAY,16
+86,evet onaylıyorum,ONAY,16
+87,Evet onaylıyorum.,ONAY,16
+88,"Merhaba, evet onaylıyorum",ONAY,16
+89,"Evet onaylıyorum, kolay gelsin",ONAY,16
+90,evet onayliyorum,ONAY,16
+91,Ok geleceğim,ONAY,17
+92,ok geleceğim,ONAY,17
+93,Ok geleceğim.,ONAY,17
+94,"Merhaba, ok geleceğim",ONAY,17
+95,"Ok geleceğim, kolay gelsin",ONAY,17
+96,ok gelecegim,ONAY,17
+97,İnşallah geleceğim,ONAY,18
+98,inşallah geleceğim,ONAY,18
+99,İnşallah geleceğim.,ONAY,18
+100,"Merhaba, inşallah geleceğim",ONAY,18
+101,"İnşallah geleceğim, kolay gelsin",ONAY,18
+102,insallah gelecegim,ONAY,18
+103,Evet uygun,ONAY,19
+104,evet uygun,ONAY,19
+105,Evet uygun.,ONAY,19
+106,"Merhaba, evet uygun",ONAY,19
+107,"Evet uygun, kolay gelsin",ONAY,19
+108,Gelemeyeceğim,IPTAL,20
+109,gelemeyeceğim,IPTAL,20
+110,Gelemeyeceğim.,IPTAL,20
+111,"Merhaba, gelemeyeceğim",IPTAL,20
+112,"Gelemeyeceğim, kolay gelsin",IPTAL,20
+113,gelemeyecegim,IPTAL,20
+114,İptal Et,IPTAL,21
+115,iptal et,IPTAL,21
+116,İptal Et.,IPTAL,21
+117,"Merhaba, iptal et",IPTAL,21
+118,"İptal Et, kolay gelsin",IPTAL,21
+119,İptal,IPTAL,22
+120,iptal,IPTAL,22
+121,İptal.,IPTAL,22
+122,"Merhaba, iptal",IPTAL,22
+123,"İptal, kolay gelsin",IPTAL,22
+124,Hayır gelemem,IPTAL,23
+125,hayır gelemem,IPTAL,23
+126,Hayır gelemem.,IPTAL,23
+127,"Merhaba, hayır gelemem",IPTAL,23
+128,"Hayır gelemem, kolay gelsin",IPTAL,23
+129,hayir gelemem,IPTAL,23
+130,Randevumu iptal edin,IPTAL,24
+131,randevumu iptal edin,IPTAL,24
+132,Randevumu iptal edin.,IPTAL,24
+133,"Merhaba, randevumu iptal edin",IPTAL,24
+134,"Randevumu iptal edin, kolay gelsin",IPTAL,24
+135,Maalesef gelemiyorum,IPTAL,25
+136,maalesef gelemiyorum,IPTAL,25
+137,Maalesef gelemiyorum.,IPTAL,25
+138,"Merhaba, maalesef gelemiyorum",IPTAL,25
+139,"Maalesef gelemiyorum, kolay gelsin",IPTAL,25
+140,Gelmeyeceğim,IPTAL,26
+141,gelmeyeceğim,IPTAL,26
+142,Gelmeyeceğim.,IPTAL,26
+143,"Merhaba, gelmeyeceğim",IPTAL,26
+144,"Gelmeyeceğim, kolay gelsin",IPTAL,26
+145,gelmeyecegim,IPTAL,26
+146,Vazgeçtim,IPTAL,27
+147,vazgeçtim,IPTAL,27
+148,Vazgeçtim.,IPTAL,27
+149,"Merhaba, vazgeçtim",IPTAL,27
+150,"Vazgeçtim, kolay gelsin",IPTAL,27
+151,vazgectim,IPTAL,27
+152,İşim çıktı gelemem,IPTAL,28
+153,işim çıktı gelemem,IPTAL,28
+154,İşim çıktı gelemem.,IPTAL,28
+155,"Merhaba, işim çıktı gelemem",IPTAL,28
+156,"İşim çıktı gelemem, kolay gelsin",IPTAL,28
+157,isim cikti gelemem,IPTAL,28
+158,İptal etmek istiyorum,IPTAL,29
+159,iptal etmek istiyorum,IPTAL,29
+160,İptal etmek istiyorum.,IPTAL,29
+161,"Merhaba, iptal etmek istiyorum",IPTAL,29
+162,"İptal etmek istiyorum, kolay gelsin",IPTAL,29
+163,Hayır,IPTAL,30
+164,hayır,IPTAL,30
+165,Hayır.,IPTAL,30
+166,"Merhaba, hayır",IPTAL,30
+167,"Hayır, kolay gelsin",IPTAL,30
+168,hayir,IPTAL,30
+169,Şehir dışındayım gelemem,IPTAL,31
+170,şehir dışındayım gelemem,IPTAL,31
+171,Şehir dışındayım gelemem.,IPTAL,31
+172,"Merhaba, şehir dışındayım gelemem",IPTAL,31
+173,"Şehir dışındayım gelemem, kolay gelsin",IPTAL,31
+174,sehir disindayim gelemem,IPTAL,31
+175,Hastanelik bir durum kalmadı iptal edin,IPTAL,32
+176,hastanelik bir durum kalmadı iptal edin,IPTAL,32
+177,Hastanelik bir durum kalmadı iptal edin.,IPTAL,32
+178,"Merhaba, hastanelik bir durum kalmadı iptal edin",IPTAL,32
+179,"Hastanelik bir durum kalmadı iptal edin, kolay gelsin",IPTAL,32
+180,hastanelik bir durum kalmadi iptal edin,IPTAL,32
+181,Lütfen iptal edin,IPTAL,33
+182,lütfen iptal edin,IPTAL,33
+183,Lütfen iptal edin.,IPTAL,33
+184,"Merhaba, lütfen iptal edin",IPTAL,33
+185,"Lütfen iptal edin, kolay gelsin",IPTAL,33
+186,lutfen iptal edin,IPTAL,33
+187,Gelmem mümkün değil,IPTAL,34
+188,gelmem mümkün değil,IPTAL,34
+189,Gelmem mümkün değil.,IPTAL,34
+190,"Merhaba, gelmem mümkün değil",IPTAL,34
+191,"Gelmem mümkün değil, kolay gelsin",IPTAL,34
+192,gelmem mumkun degil,IPTAL,34
+193,Yetişemem iptal olsun,IPTAL,35
+194,yetişemem iptal olsun,IPTAL,35
+195,Yetişemem iptal olsun.,IPTAL,35
+196,"Merhaba, yetişemem iptal olsun",IPTAL,35
+197,"Yetişemem iptal olsun, kolay gelsin",IPTAL,35
+198,yetisemem iptal olsun,IPTAL,35
+199,Başka bir güne alabilir miyiz?,ERTELEME,36
+200,başka bir güne alabilir miyiz?,ERTELEME,36
+201,"Merhaba, başka bir güne alabilir miyiz?",ERTELEME,36
+202,Başka bir güne alabilir miyiz? Kolay gelsin,ERTELEME,36
+203,baska bir gune alabilir miyiz?,ERTELEME,36
+204,Ertelemek istiyorum,ERTELEME,37
+205,ertelemek istiyorum,ERTELEME,37
+206,Ertelemek istiyorum.,ERTELEME,37
+207,"Merhaba, ertelemek istiyorum",ERTELEME,37
+208,"Ertelemek istiyorum, kolay gelsin",ERTELEME,37
+209,Daha ileri bir tarihe alın,ERTELEME,38
+210,daha ileri bir tarihe alın,ERTELEME,38
+211,Daha ileri bir tarihe alın.,ERTELEME,38
+212,"Merhaba, daha ileri bir tarihe alın",ERTELEME,38
+213,"Daha ileri bir tarihe alın, kolay gelsin",ERTELEME,38
+214,daha ileri bir tarihe alin,ERTELEME,38
+215,"Yarın olmaz, haftaya uygunum",ERTELEME,39
+216,"yarın olmaz, haftaya uygunum",ERTELEME,39
+217,"Yarın olmaz, haftaya uygunum.",ERTELEME,39
+218,"Merhaba, yarın olmaz, haftaya uygunum",ERTELEME,39
+219,"Yarın olmaz, haftaya uygunum, kolay gelsin",ERTELEME,39
+220,"yarin olmaz, haftaya uygunum",ERTELEME,39
+221,Saatini değiştirebilir miyiz?,ERTELEME,40
+222,saatini değiştirebilir miyiz?,ERTELEME,40
+223,"Merhaba, saatini değiştirebilir miyiz?",ERTELEME,40
+224,Saatini değiştirebilir miyiz? Kolay gelsin,ERTELEME,40
+225,saatini degistirebilir miyiz?,ERTELEME,40
+226,Başka güne alın lütfen,ERTELEME,41
+227,başka güne alın lütfen,ERTELEME,41
+228,Başka güne alın lütfen.,ERTELEME,41
+229,"Merhaba, başka güne alın lütfen",ERTELEME,41
+230,"Başka güne alın lütfen, kolay gelsin",ERTELEME,41
+231,baska gune alin lutfen,ERTELEME,41
+232,Öğleden sonraya alabilir miyiz?,ERTELEME,42
+233,öğleden sonraya alabilir miyiz?,ERTELEME,42
+234,"Merhaba, öğleden sonraya alabilir miyiz?",ERTELEME,42
+235,Öğleden sonraya alabilir miyiz? Kolay gelsin,ERTELEME,42
+236,ogleden sonraya alabilir miyiz?,ERTELEME,42
+237,Randevuyu ileri atın,ERTELEME,43
+238,randevuyu ileri atın,ERTELEME,43
+239,Randevuyu ileri atın.,ERTELEME,43
+240,"Merhaba, randevuyu ileri atın",ERTELEME,43
+241,"Randevuyu ileri atın, kolay gelsin",ERTELEME,43
+242,randevuyu ileri atin,ERTELEME,43
+243,Başka saat var mı?,ERTELEME,44
+244,başka saat var mı?,ERTELEME,44
+245,"Merhaba, başka saat var mı?",ERTELEME,44
+246,Başka saat var mı? Kolay gelsin,ERTELEME,44
+247,baska saat var mi?,ERTELEME,44
+248,Pazartesiye alabilir misiniz?,ERTELEME,45
+249,pazartesiye alabilir misiniz?,ERTELEME,45
+250,"Merhaba, pazartesiye alabilir misiniz?",ERTELEME,45
+251,Pazartesiye alabilir misiniz? Kolay gelsin,ERTELEME,45
+252,Hangi binaya gideceğim?,SORU,46
+253,hangi binaya gideceğim?,SORU,46
+254,"Merhaba, hangi binaya gideceğim?",SORU,46
+255,Hangi binaya gideceğim? Kolay gelsin,SORU,46
+256,hangi binaya gidecegim?,SORU,46
+257,Yanımda ne getirmeliyim?,SORU,47
+258,yanımda ne getirmeliyim?,SORU,47
+259,"Merhaba, yanımda ne getirmeliyim?",SORU,47
+260,Yanımda ne getirmeliyim? Kolay gelsin,SORU,47
+261,yanimda ne getirmeliyim?,SORU,47
+262,Aç mı gelmeliyim?,SORU,48
+263,aç mı gelmeliyim?,SORU,48
+264,"Merhaba, aç mı gelmeliyim?",SORU,48
+265,Aç mı gelmeliyim? Kolay gelsin,SORU,48
+266,ac mi gelmeliyim?,SORU,48
+267,Doktorum kim?,SORU,49
+268,doktorum kim?,SORU,49
+269,"Merhaba, doktorum kim?",SORU,49
+270,Doktorum kim? Kolay gelsin,SORU,49
+271,Kaç dakika önce orada olmalıyım?,SORU,50
+272,kaç dakika önce orada olmalıyım?,SORU,50
+273,"Merhaba, kaç dakika önce orada olmalıyım?",SORU,50
+274,Kaç dakika önce orada olmalıyım? Kolay gelsin,SORU,50
+275,kac dakika once orada olmaliyim?,SORU,50
+276,Tahlil sonuçlarımı getireyim mi?,SORU,51
+277,tahlil sonuçlarımı getireyim mi?,SORU,51
+278,"Merhaba, tahlil sonuçlarımı getireyim mi?",SORU,51
+279,Tahlil sonuçlarımı getireyim mi? Kolay gelsin,SORU,51
+280,tahlil sonuclarimi getireyim mi?,SORU,51
+281,Otopark var mı?,SORU,52
+282,otopark var mı?,SORU,52
+283,"Merhaba, otopark var mı?",SORU,52
+284,Otopark var mı? Kolay gelsin,SORU,52
+285,otopark var mi?,SORU,52
+286,Sevk gerekiyor mu?,SORU,53
+287,sevk gerekiyor mu?,SORU,53
+288,"Merhaba, sevk gerekiyor mu?",SORU,53
+289,Sevk gerekiyor mu? Kolay gelsin,SORU,53
+290,Randevu saatim kaçtı?,SORU,54
+291,randevu saatim kaçtı?,SORU,54
+292,"Merhaba, randevu saatim kaçtı?",SORU,54
+293,Randevu saatim kaçtı? Kolay gelsin,SORU,54
+294,randevu saatim kacti?,SORU,54
+295,Refakatçi gelebilir mi?,SORU,55
+296,refakatçi gelebilir mi?,SORU,55
+297,"Merhaba, refakatçi gelebilir mi?",SORU,55
+298,Refakatçi gelebilir mi? Kolay gelsin,SORU,55
+299,refakatci gelebilir mi?,SORU,55
+300,Bakacağım,BELIRSIZ,56
+301,bakacağım,BELIRSIZ,56
+302,Bakacağım.,BELIRSIZ,56
+303,"Merhaba, bakacağım",BELIRSIZ,56
+304,"Bakacağım, kolay gelsin",BELIRSIZ,56
+305,bakacagim,BELIRSIZ,56
+306,Bilmiyorum,BELIRSIZ,57
+307,bilmiyorum,BELIRSIZ,57
+308,Bilmiyorum.,BELIRSIZ,57
+309,"Merhaba, bilmiyorum",BELIRSIZ,57
+310,"Bilmiyorum, kolay gelsin",BELIRSIZ,57
+311,Belki,BELIRSIZ,58
+312,belki,BELIRSIZ,58
+313,Belki.,BELIRSIZ,58
+314,"Merhaba, belki",BELIRSIZ,58
+315,"Belki, kolay gelsin",BELIRSIZ,58
+316,Emin değilim,BELIRSIZ,59
+317,emin değilim,BELIRSIZ,59
+318,Emin değilim.,BELIRSIZ,59
+319,"Merhaba, emin değilim",BELIRSIZ,59
+320,"Emin değilim, kolay gelsin",BELIRSIZ,59
+321,emin degilim,BELIRSIZ,59
+322,Sonra haber veririm,BELIRSIZ,60
+323,sonra haber veririm,BELIRSIZ,60
+324,Sonra haber veririm.,BELIRSIZ,60
+325,"Merhaba, sonra haber veririm",BELIRSIZ,60
+326,"Sonra haber veririm, kolay gelsin",BELIRSIZ,60
+327,Hmm,BELIRSIZ,61
+328,hmm,BELIRSIZ,61
+329,Hmm.,BELIRSIZ,61
+330,"Merhaba, hmm",BELIRSIZ,61
+331,"Hmm, kolay gelsin",BELIRSIZ,61
+332,Duruma göre,BELIRSIZ,62
+333,duruma göre,BELIRSIZ,62
+334,Duruma göre.,BELIRSIZ,62
+335,"Merhaba, duruma göre",BELIRSIZ,62
+336,"Duruma göre, kolay gelsin",BELIRSIZ,62
+337,duruma gore,BELIRSIZ,62
+338,Yazarım size,BELIRSIZ,63
+339,yazarım size,BELIRSIZ,63
+340,Yazarım size.,BELIRSIZ,63
+341,"Merhaba, yazarım size",BELIRSIZ,63
+342,"Yazarım size, kolay gelsin",BELIRSIZ,63
+343,yazarim size,BELIRSIZ,63
+344,Bir sorayım,BELIRSIZ,64
+345,bir sorayım,BELIRSIZ,64
+346,Bir sorayım.,BELIRSIZ,64
+347,"Merhaba, bir sorayım",BELIRSIZ,64
+348,"Bir sorayım, kolay gelsin",BELIRSIZ,64
+349,bir sorayim,BELIRSIZ,64
+350,...,BELIRSIZ,65
+351,"Merhaba, ...",BELIRSIZ,65
+352,... Kolay gelsin,BELIRSIZ,65
+353,Kim bu?,BELIRSIZ,66
+354,kim bu?,BELIRSIZ,66
+355,"Merhaba, kim bu?",BELIRSIZ,66
+356,Kim bu? Kolay gelsin,BELIRSIZ,66
+357,Yanlış numara galiba,BELIRSIZ,67
+358,yanlış numara galiba,BELIRSIZ,67
+359,Yanlış numara galiba.,BELIRSIZ,67
+360,"Merhaba, yanlış numara galiba",BELIRSIZ,67
+361,"Yanlış numara galiba, kolay gelsin",BELIRSIZ,67
+362,yanlis numara galiba,BELIRSIZ,67

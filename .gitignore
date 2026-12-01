@@ -1,0 +1,15 @@
+# Üretilen veri repoya girmez (büyük olur); yalnızca küçük örnek klasörü girebilir
+cikti/*
+!cikti/.gitkeep
+!cikti/ornek_csv/
+!cikti/ornek_gorunum/
+*.db
+*.sqlite
+*.db.yeni
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

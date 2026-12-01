@@ -1,0 +1,371 @@
+bildirim_id,randevu_id,hasta_id,tur,kanal,mesaj_metni,gonderim_zamani,yanit_metni,yanit_niyeti,yanit_zamani
+1,1,205,HATIRLATMA,SMS,Yarın saat 08:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 08:15:00,Gelirim,ONAY,2026-08-10 08:29:03
+2,2,61,HATIRLATMA,WHATSAPP,Yarın saat 08:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 08:30:00,Evet uygun,ONAY,2026-08-10 09:11:15
+3,3,64,HATIRLATMA,WHATSAPP,Yarın saat 08:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 08:45:00,Tamam oradayım,ONAY,2026-08-10 09:49:21
+4,5,263,HATIRLATMA,TELEGRAM,Yarın saat 09:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 09:15:00,Evet geleceğim,ONAY,2026-08-10 11:10:14
+5,8,7,HATIRLATMA,SMS,Yarın saat 10:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 10:30:00,,,
+6,9,132,HATIRLATMA,WHATSAPP,Yarın saat 11:00'de Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 11:00:00,Evet teşekkürler,ONAY,2026-08-10 12:06:15
+7,10,174,HATIRLATMA,WEB,Yarın saat 11:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 11:15:00,Evet uygun,ONAY,2026-08-10 11:32:04
+8,11,8,HATIRLATMA,TELEGRAM,Yarın saat 11:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 11:30:00,Evet hocam,ONAY,2026-08-10 11:52:16
+9,12,158,HATIRLATMA,SMS,Yarın saat 13:00'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 13:00:00,Evet teşekkürler,ONAY,2026-08-10 14:44:47
+10,13,241,HATIRLATMA,WHATSAPP,Yarın saat 13:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 13:15:00,Evet hocam,ONAY,2026-08-10 14:34:57
+11,14,83,HATIRLATMA,WHATSAPP,Yarın saat 13:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 13:45:00,Geliyorum,ONAY,2026-08-10 14:09:25
+12,15,23,HATIRLATMA,WHATSAPP,Yarın saat 14:00'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 14:00:00,Kesinlikle geleceğim,ONAY,2026-08-10 14:24:25
+13,16,193,HATIRLATMA,WHATSAPP,Yarın saat 14:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 14:30:00,,,
+14,17,128,HATIRLATMA,SMS,Yarın saat 14:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 14:45:00,,,
+15,19,236,HATIRLATMA,SMS,Yarın saat 15:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 15:45:00,,,
+16,20,134,HATIRLATMA,SMS,Yarın saat 08:15'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 08:15:00,Kesinlikle geleceğim,ONAY,2026-08-10 09:30:21
+17,21,26,HATIRLATMA,WHATSAPP,Yarın saat 09:00'da Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 09:00:00,İşim çıktı gelemem,IPTAL,2026-08-10 09:18:20
+18,21,26,IPTAL_ONAYI,WHATSAPP,Endokrinoloji randevunuz iptal edildi.,2026-08-10 09:18:25,,,
+19,22,141,HATIRLATMA,WHATSAPP,Yarın saat 09:15'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 09:15:00,,,
+20,23,39,HATIRLATMA,SMS,Yarın saat 10:45'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 10:45:00,İnşallah geleceğim,ONAY,2026-08-10 12:28:25
+21,24,200,HATIRLATMA,SMS,Yarın saat 11:15'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 11:15:00,Tamamdır gelirim,ONAY,2026-08-10 11:55:35
+22,26,113,HATIRLATMA,TELEGRAM,Yarın saat 11:45'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 11:45:00,,,
+23,29,64,HATIRLATMA,WHATSAPP,Yarın saat 14:00'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 14:00:00,Gelirim,ONAY,2026-08-10 15:53:44
+24,30,292,HATIRLATMA,SMS,Yarın saat 15:45'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-10 15:45:00,,,
+25,31,85,HATIRLATMA,WHATSAPP,Yarın saat 08:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 08:15:00,,,
+26,32,230,HATIRLATMA,WHATSAPP,Yarın saat 08:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 08:30:00,İptal Et,IPTAL,2026-08-12 09:26:27
+27,32,230,IPTAL_ONAYI,WHATSAPP,Kadın Hastalıkları ve Doğum randevunuz iptal edildi.,2026-08-12 09:26:32,,,
+28,33,252,HATIRLATMA,WHATSAPP,Yarın saat 08:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 08:45:00,Evet geleceğim,ONAY,2026-08-12 10:10:02
+29,34,68,HATIRLATMA,WEB,Yarın saat 09:00'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 09:00:00,Evet hocam,ONAY,2026-08-12 10:33:17
+30,35,77,HATIRLATMA,SMS,Yarın saat 09:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 09:15:00,Tamam oradayım,ONAY,2026-08-12 10:43:18
+31,36,103,HATIRLATMA,WHATSAPP,Yarın saat 09:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 09:30:00,Tamamdır gelirim,ONAY,2026-08-12 10:10:22
+32,37,167,HATIRLATMA,WHATSAPP,Yarın saat 09:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 09:45:00,,,
+33,38,300,HATIRLATMA,WHATSAPP,Yarın saat 10:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 10:15:00,İşim çıktı gelemem,IPTAL,2026-08-12 10:58:56
+34,38,300,IPTAL_ONAYI,WHATSAPP,Kadın Hastalıkları ve Doğum randevunuz iptal edildi.,2026-08-12 10:59:01,,,
+35,42,221,HATIRLATMA,WHATSAPP,Yarın saat 11:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 11:45:00,Tamam oradayım,ONAY,2026-08-12 11:50:19
+36,43,36,HATIRLATMA,WHATSAPP,Yarın saat 13:00'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 13:00:00,Kesinlikle geleceğim,ONAY,2026-08-12 14:53:16
+37,44,23,HATIRLATMA,WHATSAPP,Yarın saat 13:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 13:15:00,,,
+38,45,161,HATIRLATMA,SMS,Yarın saat 14:00'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 14:00:00,Kesinlikle geleceğim,ONAY,2026-08-12 15:08:01
+39,46,145,HATIRLATMA,WHATSAPP,Yarın saat 14:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 14:15:00,,,
+40,47,248,HATIRLATMA,TELEGRAM,Yarın saat 14:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 14:30:00,,,
+41,48,74,HATIRLATMA,WHATSAPP,Yarın saat 15:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 15:15:00,Evet,ONAY,2026-08-12 17:09:19
+42,49,275,HATIRLATMA,SMS,Yarın saat 15:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 15:30:00,,,
+43,50,59,HATIRLATMA,WHATSAPP,Yarın saat 15:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 15:45:00,Ok geleceğim,ONAY,2026-08-12 17:11:46
+44,51,32,HATIRLATMA,SMS,Yarın saat 08:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 08:30:00,Olur,ONAY,2026-08-12 09:22:01
+45,52,58,HATIRLATMA,WHATSAPP,Yarın saat 08:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 08:45:00,Evet onaylıyorum,ONAY,2026-08-12 08:54:51
+46,53,63,HATIRLATMA,WHATSAPP,Yarın saat 09:00'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 09:00:00,Olur,ONAY,2026-08-12 09:41:38
+47,54,196,HATIRLATMA,WHATSAPP,Yarın saat 09:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 09:30:00,Randevuma geleceğim,ONAY,2026-08-12 09:54:43
+48,55,126,HATIRLATMA,SMS,Yarın saat 10:00'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 10:00:00,Tamam oradayım,ONAY,2026-08-12 10:30:02
+49,56,96,HATIRLATMA,SMS,Yarın saat 10:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 10:30:00,,,
+50,57,288,HATIRLATMA,WHATSAPP,Yarın saat 11:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 11:30:00,,,
+51,58,173,HATIRLATMA,WHATSAPP,Yarın saat 11:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 11:45:00,,,
+52,59,152,HATIRLATMA,SMS,Yarın saat 13:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 13:15:00,Tamamdır gelirim,ONAY,2026-08-12 14:10:22
+53,60,231,HATIRLATMA,WHATSAPP,Yarın saat 14:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-12 14:45:00,"Evet, orada olacağım",ONAY,2026-08-12 15:48:19
+54,62,219,HATIRLATMA,TELEGRAM,Yarın saat 08:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 08:15:00,Yetişemem iptal olsun,IPTAL,2026-08-17 08:44:01
+55,62,219,IPTAL_ONAYI,TELEGRAM,Dahiliye randevunuz iptal edildi.,2026-08-17 08:44:06,,,
+56,62,284,BOS_RANDEVU_TEKLIFI,WHATSAPP,"18.08.2026 08:15 için Dahiliye branşında boş randevu oluştu, onaylıyor musunuz?",2026-08-17 08:44:31,Evet onaylıyorum,ONAY,2026-08-17 08:47:52
+57,64,149,HATIRLATMA,SMS,Yarın saat 08:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 08:45:00,Evet onaylıyorum,ONAY,2026-08-17 10:02:27
+58,65,191,HATIRLATMA,TELEGRAM,Yarın saat 09:00'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 09:00:00,,,
+59,66,40,HATIRLATMA,WHATSAPP,Yarın saat 09:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 09:15:00,,,
+60,67,95,HATIRLATMA,WHATSAPP,Yarın saat 09:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 09:30:00,...,BELIRSIZ,2026-08-17 11:20:16
+61,68,4,HATIRLATMA,WHATSAPP,Yarın saat 10:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 10:45:00,Kesinlikle geleceğim,ONAY,2026-08-17 11:48:16
+62,70,100,HATIRLATMA,SMS,Yarın saat 11:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 11:15:00,,,
+63,71,60,HATIRLATMA,SMS,Yarın saat 13:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 13:15:00,Tamamdır gelirim,ONAY,2026-08-17 13:22:47
+64,72,192,HATIRLATMA,SMS,Yarın saat 13:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 13:30:00,"Evet, orada olacağım",ONAY,2026-08-17 13:41:20
+65,73,226,HATIRLATMA,WHATSAPP,Yarın saat 14:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 14:45:00,İnşallah geleceğim,ONAY,2026-08-17 16:09:54
+66,74,118,HATIRLATMA,WEB,Yarın saat 15:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 15:15:00,Ok geleceğim,ONAY,2026-08-17 15:50:18
+67,75,90,HATIRLATMA,WHATSAPP,Yarın saat 15:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 15:30:00,,,
+68,76,144,HATIRLATMA,SMS,Yarın saat 15:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 15:45:00,Tamam,ONAY,2026-08-17 17:39:32
+69,77,33,HATIRLATMA,SMS,Yarın saat 08:00'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 08:00:00,,,
+70,78,281,HATIRLATMA,WHATSAPP,Yarın saat 08:20'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 08:20:00,"Evet, orada olacağım",ONAY,2026-08-17 08:58:17
+71,79,193,HATIRLATMA,WHATSAPP,Yarın saat 08:30'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 08:30:00,İptal,IPTAL,2026-08-17 09:33:52
+72,79,193,IPTAL_ONAYI,WHATSAPP,Göz Hastalıkları randevunuz iptal edildi.,2026-08-17 09:33:57,,,
+73,80,220,HATIRLATMA,WHATSAPP,Yarın saat 08:40'ta Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 08:40:00,,,
+74,81,118,HATIRLATMA,WEB,Yarın saat 09:30'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 09:30:00,,,
+75,82,174,HATIRLATMA,WEB,Yarın saat 09:40'ta Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 09:40:00,Lütfen iptal edin,IPTAL,2026-08-17 10:09:25
+76,82,174,IPTAL_ONAYI,WEB,Göz Hastalıkları randevunuz iptal edildi.,2026-08-17 10:09:30,,,
+77,83,208,HATIRLATMA,SMS,Yarın saat 10:10'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 10:10:00,Onaylıyorum,ONAY,2026-08-17 11:40:33
+78,85,113,HATIRLATMA,TELEGRAM,Yarın saat 10:30'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 10:30:00,Olur,ONAY,2026-08-17 12:24:32
+79,87,53,HATIRLATMA,SMS,Yarın saat 13:00'te Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 13:00:00,Tamamdır gelirim,ONAY,2026-08-17 13:34:04
+80,88,146,HATIRLATMA,WHATSAPP,Yarın saat 13:20'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 13:20:00,,,
+81,90,59,HATIRLATMA,WHATSAPP,Yarın saat 14:30'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 14:30:00,,,
+82,91,124,HATIRLATMA,WHATSAPP,Yarın saat 14:40'ta Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 14:40:00,,,
+83,92,140,HATIRLATMA,WEB,Yarın saat 14:50'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 14:50:00,,,
+84,93,57,HATIRLATMA,SMS,Yarın saat 15:30'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 15:30:00,Randevuma geleceğim,ONAY,2026-08-17 17:21:38
+85,94,12,HATIRLATMA,TELEGRAM,Yarın saat 15:40'ta Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 15:40:00,Evet,ONAY,2026-08-17 17:32:30
+86,95,5,HATIRLATMA,SMS,Yarın saat 15:50'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-17 15:50:00,Randevumu iptal edin,IPTAL,2026-08-17 16:07:52
+87,95,5,IPTAL_ONAYI,SMS,Göz Hastalıkları randevunuz iptal edildi.,2026-08-17 16:07:57,,,
+88,96,289,HATIRLATMA,WHATSAPP,Yarın saat 08:00'de Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-20 08:00:00,Evet hocam,ONAY,2026-08-20 08:45:15
+89,98,226,HATIRLATMA,WHATSAPP,Yarın saat 10:30'da Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-20 10:30:00,Evet geleceğim,ONAY,2026-08-20 11:39:08
+90,102,60,HATIRLATMA,SMS,Yarın saat 13:00'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-20 13:00:00,Ok geleceğim,ONAY,2026-08-20 13:29:00
+91,104,82,HATIRLATMA,WHATSAPP,Yarın saat 14:00'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-20 14:00:00,Onaylıyorum,ONAY,2026-08-20 14:40:10
+92,105,74,HATIRLATMA,WHATSAPP,Yarın saat 15:15'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-20 15:15:00,Randevu saatim kaçtı?,SORU,2026-08-20 16:24:14
+93,107,26,HATIRLATMA,WHATSAPP,Yarın saat 08:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 08:30:00,Geliyorum,ONAY,2026-08-30 10:12:06
+94,108,113,HATIRLATMA,TELEGRAM,Yarın saat 09:00'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 09:00:00,Randevuma geleceğim,ONAY,2026-08-30 10:19:31
+95,109,180,HATIRLATMA,WHATSAPP,Yarın saat 09:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 09:30:00,Evet onaylıyorum,ONAY,2026-08-30 10:41:37
+96,110,126,HATIRLATMA,SMS,Yarın saat 09:40'ta Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 09:40:00,Geliyorum,ONAY,2026-08-30 11:31:29
+97,111,123,HATIRLATMA,WHATSAPP,Yarın saat 10:00'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 10:00:00,,,
+98,112,32,HATIRLATMA,SMS,Yarın saat 10:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 10:30:00,Yazarım size,BELIRSIZ,2026-08-30 11:15:48
+99,113,176,HATIRLATMA,SMS,Yarın saat 10:40'ta Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 10:40:00,,,
+100,114,91,HATIRLATMA,WHATSAPP,Yarın saat 10:50'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 10:50:00,Gelemeyeceğim,IPTAL,2026-08-30 11:10:55
+101,114,91,IPTAL_ONAYI,WHATSAPP,Dermatoloji randevunuz iptal edildi.,2026-08-30 11:11:00,,,
+102,114,203,BOS_RANDEVU_TEKLIFI,SMS,"31.08.2026 10:50 için Dermatoloji branşında boş randevu oluştu, onaylıyor musunuz?",2026-08-30 11:11:25,,,
+103,114,175,BOS_RANDEVU_TEKLIFI,SMS,"31.08.2026 10:50 için Dermatoloji branşında boş randevu oluştu, onaylıyor musunuz?",2026-08-30 11:11:25,Onaylıyorum,ONAY,2026-08-30 11:25:46
+104,116,148,HATIRLATMA,SMS,Yarın saat 11:00'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 11:00:00,Geleceğim,ONAY,2026-08-30 12:31:58
+105,117,71,HATIRLATMA,WHATSAPP,Yarın saat 11:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 11:10:00,,,
+106,119,226,HATIRLATMA,WHATSAPP,Yarın saat 11:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 11:30:00,Randevuma geleceğim,ONAY,2026-08-30 13:08:36
+107,120,86,HATIRLATMA,WHATSAPP,Yarın saat 11:50'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 11:50:00,Hayır gelemem,IPTAL,2026-08-30 12:54:03
+108,120,86,IPTAL_ONAYI,WHATSAPP,Dermatoloji randevunuz iptal edildi.,2026-08-30 12:54:08,,,
+109,120,203,BOS_RANDEVU_TEKLIFI,SMS,"31.08.2026 11:50 için Dermatoloji branşında boş randevu oluştu, onaylıyor musunuz?",2026-08-30 12:54:33,Geleceğim,ONAY,2026-08-30 12:56:47
+110,122,60,HATIRLATMA,SMS,Yarın saat 13:00'te Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 13:00:00,,,
+111,123,221,HATIRLATMA,WHATSAPP,Yarın saat 13:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 13:10:00,Evet teşekkürler,ONAY,2026-08-30 14:38:46
+112,125,22,HATIRLATMA,TELEGRAM,Yarın saat 13:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 13:30:00,Olur,ONAY,2026-08-30 13:45:30
+113,126,100,HATIRLATMA,SMS,Yarın saat 13:40'ta Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 13:40:00,Onaylıyorum,ONAY,2026-08-30 14:34:45
+114,128,48,HATIRLATMA,WHATSAPP,Yarın saat 14:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 14:10:00,,,
+115,128,268,BOS_RANDEVU_TEKLIFI,WHATSAPP,"31.08.2026 14:10 için Dermatoloji branşında boş randevu oluştu, onaylıyor musunuz?",2026-08-30 16:10:30,,,
+116,129,204,HATIRLATMA,WHATSAPP,Yarın saat 14:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 14:30:00,,,
+117,131,18,HATIRLATMA,WHATSAPP,Yarın saat 15:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 15:10:00,,,
+118,132,171,HATIRLATMA,SMS,Yarın saat 15:20'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-30 15:20:00,Geleceğim,ONAY,2026-08-30 17:05:47
+119,134,292,HATIRLATMA,SMS,Yarın saat 09:15'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-31 09:15:00,Geleceğim,ONAY,2026-08-31 09:24:49
+120,136,64,HATIRLATMA,WHATSAPP,Yarın saat 10:30'da Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-31 10:30:00,Hangi binaya gideceğim?,SORU,2026-08-31 11:23:54
+121,137,50,HATIRLATMA,TELEGRAM,Yarın saat 10:45'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-31 10:45:00,,,
+122,138,7,HATIRLATMA,SMS,Yarın saat 11:00'de Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-31 11:00:00,Onaylıyorum,ONAY,2026-08-31 11:42:01
+123,140,15,HATIRLATMA,WEB,Yarın saat 13:00'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-31 13:00:00,,,
+124,141,300,HATIRLATMA,WHATSAPP,Yarın saat 13:45'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-31 13:45:00,Tamam oradayım,ONAY,2026-08-31 15:35:21
+125,142,280,HATIRLATMA,WHATSAPP,Yarın saat 14:15'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-31 14:15:00,Kesinlikle geleceğim,ONAY,2026-08-31 14:53:10
+126,143,3,HATIRLATMA,SMS,Yarın saat 14:45'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-31 14:45:00,...,BELIRSIZ,2026-08-31 15:36:24
+127,144,60,HATIRLATMA,SMS,Yarın saat 15:00'te Endokrinoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-08-31 15:00:00,"Evet, orada olacağım",ONAY,2026-08-31 16:08:35
+128,146,77,HATIRLATMA,SMS,Yarın saat 08:00'de Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 08:00:00,Başka bir güne alabilir miyiz?,ERTELEME,2026-09-02 09:27:37
+129,146,77,IPTAL_ONAYI,SMS,Kardiyoloji randevunuz iptal edildi.,2026-09-02 09:27:42,,,
+130,147,263,HATIRLATMA,TELEGRAM,Yarın saat 08:15'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 08:15:00,Ok geleceğim,ONAY,2026-09-02 08:45:36
+131,148,86,HATIRLATMA,WHATSAPP,Yarın saat 09:15'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 09:15:00,,,
+132,151,88,HATIRLATMA,WHATSAPP,Yarın saat 10:45'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 10:45:00,,,
+133,152,245,HATIRLATMA,WEB,Yarın saat 11:00'de Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 11:00:00,,,
+134,153,252,HATIRLATMA,WHATSAPP,Yarın saat 11:15'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 11:15:00,,,
+135,154,5,HATIRLATMA,SMS,Yarın saat 11:30'da Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 11:30:00,Vazgeçtim,IPTAL,2026-09-02 12:44:19
+136,154,5,IPTAL_ONAYI,SMS,Kardiyoloji randevunuz iptal edildi.,2026-09-02 12:44:24,,,
+137,155,192,HATIRLATMA,SMS,Yarın saat 13:00'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 13:00:00,,,
+138,156,118,HATIRLATMA,WEB,Yarın saat 13:15'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 13:15:00,,,
+139,157,126,HATIRLATMA,SMS,Yarın saat 14:00'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 14:00:00,"Evet, orada olacağım",ONAY,2026-09-02 15:21:24
+140,158,285,HATIRLATMA,WHATSAPP,Yarın saat 14:15'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 14:15:00,Hmm,BELIRSIZ,2026-09-02 15:59:30
+141,159,36,HATIRLATMA,WHATSAPP,Yarın saat 14:30'da Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 14:30:00,,,
+142,160,292,HATIRLATMA,SMS,Yarın saat 14:45'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 14:45:00,Olur,ONAY,2026-09-02 15:25:24
+143,161,202,HATIRLATMA,SMS,Yarın saat 15:00'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 15:00:00,Gelirim,ONAY,2026-09-02 15:15:01
+144,163,174,HATIRLATMA,WEB,Yarın saat 08:45'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 08:45:00,,,
+145,166,228,HATIRLATMA,WHATSAPP,Yarın saat 10:30'da Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 10:30:00,,,
+146,167,123,HATIRLATMA,WHATSAPP,Yarın saat 10:45'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 10:45:00,,,
+147,168,124,HATIRLATMA,WHATSAPP,Yarın saat 11:00'de Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 11:00:00,Onaylıyorum,ONAY,2026-09-02 11:22:24
+148,169,165,HATIRLATMA,WHATSAPP,Yarın saat 11:15'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 11:15:00,,,
+149,170,268,HATIRLATMA,WHATSAPP,Yarın saat 11:45'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 11:45:00,Gelirim,ONAY,2026-09-02 12:06:49
+150,172,130,HATIRLATMA,SMS,Yarın saat 13:15'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 13:15:00,,,
+151,173,287,HATIRLATMA,WHATSAPP,Yarın saat 14:00'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 14:00:00,Tamam,ONAY,2026-09-02 14:43:28
+152,174,168,HATIRLATMA,WHATSAPP,Yarın saat 15:30'da Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-02 15:30:00,Evet hocam,ONAY,2026-09-02 17:03:47
+153,175,223,HATIRLATMA,WHATSAPP,Yarın saat 08:45'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 08:45:00,,,
+154,176,78,HATIRLATMA,WHATSAPP,Yarın saat 09:00'da Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 09:00:00,"Evet, orada olacağım",ONAY,2026-09-08 09:22:40
+155,177,224,HATIRLATMA,SMS,Yarın saat 09:15'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 09:15:00,Geliyorum,ONAY,2026-09-08 10:51:22
+156,178,246,HATIRLATMA,SMS,Yarın saat 09:30'da Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 09:30:00,Evet hocam,ONAY,2026-09-08 10:01:36
+157,179,182,HATIRLATMA,WHATSAPP,Yarın saat 10:00'da Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 10:00:00,Evet teşekkürler,ONAY,2026-09-08 10:53:11
+158,180,85,HATIRLATMA,WHATSAPP,Yarın saat 10:45'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 10:45:00,Randevuma geleceğim,ONAY,2026-09-08 12:37:29
+159,181,189,HATIRLATMA,WHATSAPP,Yarın saat 11:00'de Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 11:00:00,Evet onaylıyorum,ONAY,2026-09-08 11:14:16
+160,182,220,HATIRLATMA,WHATSAPP,Yarın saat 11:15'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 11:15:00,Evet hocam,ONAY,2026-09-08 11:49:17
+161,183,237,HATIRLATMA,SMS,Yarın saat 11:45'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 11:45:00,Kesinlikle geleceğim,ONAY,2026-09-08 13:16:15
+162,184,221,HATIRLATMA,WHATSAPP,Yarın saat 13:00'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 13:00:00,Kesinlikle geleceğim,ONAY,2026-09-08 13:14:54
+163,185,21,HATIRLATMA,WHATSAPP,Yarın saat 13:45'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 13:45:00,Evet geleceğim,ONAY,2026-09-08 13:49:29
+164,186,243,HATIRLATMA,WEB,Yarın saat 14:00'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 14:00:00,Onaylıyorum,ONAY,2026-09-08 15:03:05
+165,188,48,HATIRLATMA,WHATSAPP,Yarın saat 15:15'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 15:15:00,,,
+166,189,129,HATIRLATMA,WHATSAPP,Yarın saat 15:45'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-08 15:45:00,,,
+167,191,92,HATIRLATMA,WHATSAPP,Yarın saat 08:15'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 08:15:00,Evet onaylıyorum,ONAY,2026-09-10 08:20:32
+168,192,8,HATIRLATMA,TELEGRAM,Yarın saat 08:30'da Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 08:30:00,Evet geleceğim,ONAY,2026-09-10 09:52:10
+169,194,187,HATIRLATMA,WHATSAPP,Yarın saat 09:00'da Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 09:00:00,Geleceğim,ONAY,2026-09-10 10:00:48
+170,195,160,HATIRLATMA,WHATSAPP,Yarın saat 09:30'da Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 09:30:00,Tamamdır gelirim,ONAY,2026-09-10 09:35:54
+171,196,8,BOS_RANDEVU_TEKLIFI,TELEGRAM,"11.09.2026 10:00 için Genel Cerrahi branşında boş randevu oluştu, onaylıyor musunuz?",2026-09-11 03:01:19,,,
+172,197,292,HATIRLATMA,SMS,Yarın saat 10:45'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 10:45:00,,,
+173,198,6,HATIRLATMA,WHATSAPP,Yarın saat 11:00'de Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 11:00:00,Otopark var mı?,SORU,2026-09-10 11:29:04
+174,199,205,HATIRLATMA,SMS,Yarın saat 11:15'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 11:15:00,Evet uygun,ONAY,2026-09-10 11:41:44
+175,200,212,HATIRLATMA,TELEGRAM,Yarın saat 13:30'da Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 13:30:00,,,
+176,201,259,HATIRLATMA,WHATSAPP,Yarın saat 13:45'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 13:45:00,,,
+177,202,226,HATIRLATMA,WHATSAPP,Yarın saat 14:00'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 14:00:00,,,
+178,203,36,HATIRLATMA,WHATSAPP,Yarın saat 14:15'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 14:15:00,,,
+179,204,23,HATIRLATMA,WHATSAPP,Yarın saat 14:30'da Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 14:30:00,Onaylıyorum,ONAY,2026-09-10 15:47:22
+180,205,130,HATIRLATMA,SMS,Yarın saat 14:45'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 14:45:00,Tamamdır gelirim,ONAY,2026-09-10 15:01:08
+181,206,12,HATIRLATMA,TELEGRAM,Yarın saat 15:00'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 15:00:00,Onaylıyorum,ONAY,2026-09-10 16:18:45
+182,207,148,HATIRLATMA,SMS,Yarın saat 15:15'te Genel Cerrahi randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-10 15:15:00,Tamamdır gelirim,ONAY,2026-09-10 16:09:24
+183,208,178,HATIRLATMA,WHATSAPP,Yarın saat 08:30'da Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 08:30:00,Evet geleceğim,ONAY,2026-09-16 08:53:27
+184,209,300,HATIRLATMA,WHATSAPP,Yarın saat 09:00'da Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 09:00:00,,,
+185,210,70,HATIRLATMA,TELEGRAM,Yarın saat 09:15'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 09:15:00,,,
+186,211,88,HATIRLATMA,WHATSAPP,Yarın saat 09:30'da Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 09:30:00,Tamam,ONAY,2026-09-16 10:40:08
+187,212,217,HATIRLATMA,SMS,Yarın saat 10:00'da Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 10:00:00,Hayır,IPTAL,2026-09-16 11:03:34
+188,212,217,IPTAL_ONAYI,SMS,Kardiyoloji randevunuz iptal edildi.,2026-09-16 11:03:39,,,
+189,213,40,HATIRLATMA,WHATSAPP,Yarın saat 10:15'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 10:15:00,Olur,ONAY,2026-09-16 11:49:16
+190,214,180,HATIRLATMA,WHATSAPP,Yarın saat 10:45'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 10:45:00,,,
+191,215,68,HATIRLATMA,WEB,Yarın saat 11:00'de Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 11:00:00,,,
+192,217,19,HATIRLATMA,WHATSAPP,Yarın saat 11:45'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 11:45:00,Geleceğim,ONAY,2026-09-16 13:27:17
+193,218,112,HATIRLATMA,WHATSAPP,Yarın saat 14:45'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 14:45:00,Şehir dışındayım gelemem,IPTAL,2026-09-16 14:51:29
+194,218,112,IPTAL_ONAYI,WHATSAPP,Kardiyoloji randevunuz iptal edildi.,2026-09-16 14:51:34,,,
+195,221,97,HATIRLATMA,SMS,Yarın saat 15:45'te Kardiyoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-16 15:45:00,,,
+196,222,166,HATIRLATMA,WHATSAPP,Yarın saat 08:00'de Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 08:00:00,Tamam oradayım,ONAY,2026-09-20 09:25:06
+197,223,145,HATIRLATMA,WHATSAPP,Yarın saat 08:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 08:15:00,Olur,ONAY,2026-09-20 09:12:36
+198,224,77,HATIRLATMA,SMS,Yarın saat 08:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 08:30:00,,,
+199,225,174,HATIRLATMA,WEB,Yarın saat 08:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 08:45:00,Geliyorum,ONAY,2026-09-20 08:58:43
+200,226,37,HATIRLATMA,WEB,Yarın saat 09:00'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 09:00:00,,,
+201,227,112,HATIRLATMA,WHATSAPP,Yarın saat 09:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 09:15:00,"Evet, orada olacağım",ONAY,2026-09-20 11:06:21
+202,228,50,HATIRLATMA,TELEGRAM,Yarın saat 09:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 09:30:00,"Evet, orada olacağım",ONAY,2026-09-20 10:06:18
+203,229,176,HATIRLATMA,SMS,Yarın saat 09:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 09:45:00,Kesinlikle geleceğim,ONAY,2026-09-20 10:46:18
+204,230,94,HATIRLATMA,SMS,Yarın saat 10:00'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 10:00:00,Randevumu iptal edin,IPTAL,2026-09-20 10:51:01
+205,230,94,IPTAL_ONAYI,SMS,Kadın Hastalıkları ve Doğum randevunuz iptal edildi.,2026-09-20 10:51:06,,,
+206,231,153,HATIRLATMA,WHATSAPP,Yarın saat 10:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 10:15:00,Evet geleceğim,ONAY,2026-09-20 11:25:31
+207,232,135,HATIRLATMA,WHATSAPP,Yarın saat 10:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 10:30:00,Geleceğim,ONAY,2026-09-20 11:17:34
+208,233,144,HATIRLATMA,SMS,Yarın saat 10:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 10:45:00,,,
+209,234,17,HATIRLATMA,SMS,Yarın saat 11:00'de Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 11:00:00,Geliyorum,ONAY,2026-09-20 11:53:34
+210,235,187,HATIRLATMA,WHATSAPP,Yarın saat 11:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 11:30:00,Ok geleceğim,ONAY,2026-09-20 12:20:55
+211,236,74,HATIRLATMA,WHATSAPP,Yarın saat 11:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 11:45:00,Gelirim,ONAY,2026-09-20 12:30:19
+212,237,130,HATIRLATMA,SMS,Yarın saat 13:00'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 13:00:00,Evet teşekkürler,ONAY,2026-09-20 14:18:31
+213,238,248,HATIRLATMA,TELEGRAM,Yarın saat 13:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 13:15:00,Evet,ONAY,2026-09-20 13:57:58
+214,239,107,HATIRLATMA,WHATSAPP,Yarın saat 13:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 13:30:00,Vazgeçtim,IPTAL,2026-09-20 14:09:37
+215,239,107,IPTAL_ONAYI,WHATSAPP,Kadın Hastalıkları ve Doğum randevunuz iptal edildi.,2026-09-20 14:09:42,,,
+216,239,176,BOS_RANDEVU_TEKLIFI,SMS,"21.09.2026 13:30 için Kadın Hastalıkları ve Doğum branşında boş randevu oluştu, onaylıyor musunuz?",2026-09-20 14:10:07,,,
+217,240,230,HATIRLATMA,WHATSAPP,Yarın saat 13:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 13:45:00,,,
+218,242,156,HATIRLATMA,WEB,Yarın saat 15:00'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-20 15:00:00,Randevuma geleceğim,ONAY,2026-09-20 16:54:03
+219,244,161,HATIRLATMA,SMS,Yarın saat 08:45'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 08:45:00,Evet onaylıyorum,ONAY,2026-09-23 10:37:43
+220,245,261,HATIRLATMA,WEB,Yarın saat 09:00'da Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 09:00:00,Tamamdır gelirim,ONAY,2026-09-23 09:40:35
+221,246,158,HATIRLATMA,SMS,Yarın saat 09:30'da Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 09:30:00,,,
+222,247,242,HATIRLATMA,WHATSAPP,Yarın saat 09:45'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 09:45:00,,,
+223,248,149,HATIRLATMA,SMS,Yarın saat 10:45'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 10:45:00,Evet hocam,ONAY,2026-09-23 11:30:06
+224,249,120,HATIRLATMA,WEB,Yarın saat 11:00'de Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 11:00:00,,,
+225,250,37,HATIRLATMA,WEB,Yarın saat 11:30'da Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 11:30:00,,,
+226,250,73,BOS_RANDEVU_TEKLIFI,WHATSAPP,"24.09.2026 11:30 için Göğüs Hastalıkları branşında boş randevu oluştu, onaylıyor musunuz?",2026-09-23 13:30:30,Geleceğim,ONAY,2026-09-23 13:35:07
+227,252,280,HATIRLATMA,WHATSAPP,Yarın saat 11:45'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 11:45:00,,,
+228,253,7,HATIRLATMA,SMS,Yarın saat 13:00'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 13:00:00,,,
+229,255,32,HATIRLATMA,SMS,Yarın saat 14:15'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 14:15:00,,,
+230,256,94,HATIRLATMA,SMS,Yarın saat 15:00'te Göğüs Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-23 15:00:00,Geliyorum,ONAY,2026-09-23 15:01:26
+231,257,107,HATIRLATMA,WHATSAPP,Yarın saat 08:00'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 08:00:00,Evet uygun,ONAY,2026-09-28 09:23:17
+232,258,227,HATIRLATMA,WEB,Yarın saat 08:10'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 08:10:00,Gelirim,ONAY,2026-09-28 08:22:34
+233,259,152,HATIRLATMA,SMS,Yarın saat 08:30'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 08:30:00,İşim çıktı gelemem,IPTAL,2026-09-28 09:46:45
+234,259,152,IPTAL_ONAYI,SMS,Göz Hastalıkları randevunuz iptal edildi.,2026-09-28 09:46:50,,,
+235,260,12,HATIRLATMA,TELEGRAM,Yarın saat 09:10'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 09:10:00,,,
+236,261,256,HATIRLATMA,WHATSAPP,Yarın saat 09:20'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 09:20:00,İnşallah geleceğim,ONAY,2026-09-28 10:13:37
+237,262,43,HATIRLATMA,WEB,Yarın saat 09:50'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 09:50:00,Evet hocam,ONAY,2026-09-28 11:16:05
+238,264,146,HATIRLATMA,WHATSAPP,Yarın saat 10:30'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 10:30:00,,,
+239,265,86,HATIRLATMA,WHATSAPP,Yarın saat 11:20'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 11:20:00,Evet uygun,ONAY,2026-09-28 13:04:04
+240,266,32,HATIRLATMA,SMS,Yarın saat 13:10'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 13:10:00,Olur,ONAY,2026-09-28 14:20:46
+241,267,94,HATIRLATMA,SMS,Yarın saat 13:50'de Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 13:50:00,Evet teşekkürler,ONAY,2026-09-28 15:35:47
+242,268,141,HATIRLATMA,WHATSAPP,Yarın saat 14:30'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 14:30:00,,,
+243,269,122,HATIRLATMA,SMS,Yarın saat 14:40'ta Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 14:40:00,Gelemeyeceğim,IPTAL,2026-09-28 15:34:20
+244,269,122,IPTAL_ONAYI,SMS,Göz Hastalıkları randevunuz iptal edildi.,2026-09-28 15:34:25,,,
+245,269,214,BOS_RANDEVU_TEKLIFI,WHATSAPP,"29.09.2026 14:40 için Göz Hastalıkları branşında boş randevu oluştu, onaylıyor musunuz?",2026-09-28 15:34:50,,,
+246,270,173,HATIRLATMA,WHATSAPP,Yarın saat 15:10'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 15:10:00,Tamam,ONAY,2026-09-28 15:35:23
+247,271,243,HATIRLATMA,WEB,Yarın saat 15:30'da Göz Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-09-28 15:30:00,Hayır gelemem,IPTAL,2026-09-28 15:32:00
+248,271,243,IPTAL_ONAYI,WEB,Göz Hastalıkları randevunuz iptal edildi.,2026-09-28 15:32:05,,,
+249,271,214,BOS_RANDEVU_TEKLIFI,WHATSAPP,"29.09.2026 15:30 için Göz Hastalıkları branşında boş randevu oluştu, onaylıyor musunuz?",2026-09-28 15:32:30,Uygun değilim,IPTAL,2026-09-28 15:54:18
+250,273,84,HATIRLATMA,SMS,Yarın saat 09:20'de Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 09:20:00,...,BELIRSIZ,2026-10-01 10:20:05
+251,274,238,HATIRLATMA,WHATSAPP,Yarın saat 10:00'da Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 10:00:00,Gelmeyeceğim,IPTAL,2026-10-01 10:37:45
+252,274,238,IPTAL_ONAYI,WHATSAPP,Psikiyatri randevunuz iptal edildi.,2026-10-01 10:37:50,,,
+253,275,222,HATIRLATMA,WHATSAPP,Yarın saat 10:20'de Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 10:20:00,,,
+254,276,123,HATIRLATMA,WHATSAPP,Yarın saat 10:40'ta Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 10:40:00,,,
+255,277,131,HATIRLATMA,WEB,Yarın saat 11:20'de Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 11:20:00,Ok geleceğim,ONAY,2026-10-01 12:40:36
+256,278,208,HATIRLATMA,SMS,Yarın saat 13:40'ta Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 13:40:00,Tamam oradayım,ONAY,2026-10-01 14:00:00
+257,279,149,HATIRLATMA,SMS,Yarın saat 14:20'de Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 14:20:00,"Evet, orada olacağım",ONAY,2026-10-01 14:23:00
+258,280,212,HATIRLATMA,TELEGRAM,Yarın saat 14:40'ta Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 14:40:00,Vazgeçtim,IPTAL,2026-10-01 15:06:10
+259,280,212,IPTAL_ONAYI,TELEGRAM,Psikiyatri randevunuz iptal edildi.,2026-10-01 15:06:15,,,
+260,281,88,HATIRLATMA,WHATSAPP,Yarın saat 15:00'te Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 15:00:00,,,
+261,282,196,HATIRLATMA,WHATSAPP,Yarın saat 15:20'de Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 15:20:00,Evet onaylıyorum,ONAY,2026-10-01 17:09:44
+262,283,158,HATIRLATMA,SMS,Yarın saat 15:40'ta Psikiyatri randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-01 15:40:00,Tamamdır gelirim,ONAY,2026-10-01 16:48:53
+263,284,7,HATIRLATMA,SMS,Yarın saat 08:15'te Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 08:15:00,,,
+264,285,5,HATIRLATMA,SMS,Yarın saat 08:15'te Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 08:15:00,Randevuma geleceğim,ONAY,2026-10-04 08:43:36
+265,286,48,HATIRLATMA,WHATSAPP,Yarın saat 08:45'te Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 08:45:00,Evet hocam,ONAY,2026-10-04 09:25:48
+266,288,67,HATIRLATMA,WHATSAPP,Yarın saat 09:30'da Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 09:30:00,,,
+267,289,224,HATIRLATMA,SMS,Yarın saat 09:45'te Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 09:45:00,Aç mı gelmeliyim?,SORU,2026-10-04 10:05:19
+268,290,189,HATIRLATMA,WHATSAPP,Yarın saat 10:00'da Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 10:00:00,,,
+269,291,298,HATIRLATMA,SMS,Yarın saat 10:30'da Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 10:30:00,Bilmiyorum,BELIRSIZ,2026-10-04 10:46:15
+270,292,220,HATIRLATMA,WHATSAPP,Yarın saat 11:00'de Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 11:00:00,...,BELIRSIZ,2026-10-04 12:38:30
+271,293,180,HATIRLATMA,WHATSAPP,Yarın saat 11:15'te Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 11:15:00,,,
+272,293,97,BOS_RANDEVU_TEKLIFI,SMS,"05.10.2026 11:15 için Ortopedi ve Travmatoloji branşında boş randevu oluştu, onaylıyor musunuz?",2026-10-04 13:15:30,Tamamdır gelirim,ONAY,2026-10-04 13:24:47
+273,295,287,HATIRLATMA,WHATSAPP,Yarın saat 11:30'da Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 11:30:00,Olur,ONAY,2026-10-04 11:41:44
+274,297,280,HATIRLATMA,WHATSAPP,Yarın saat 13:00'te Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 13:00:00,Evet teşekkürler,ONAY,2026-10-04 13:32:46
+275,298,181,HATIRLATMA,WHATSAPP,Yarın saat 13:15'te Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 13:15:00,,,
+276,299,53,HATIRLATMA,SMS,Yarın saat 14:45'te Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 14:45:00,Evet onaylıyorum,ONAY,2026-10-04 15:39:01
+277,300,159,HATIRLATMA,WHATSAPP,Yarın saat 15:00'te Ortopedi ve Travmatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-04 15:00:00,Evet teşekkürler,ONAY,2026-10-04 15:31:13
+278,301,161,HATIRLATMA,SMS,Yarın saat 08:00'de Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-07 08:00:00,Tamamdır gelirim,ONAY,2026-10-07 09:03:38
+279,302,25,HATIRLATMA,SMS,Yarın saat 08:15'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-07 08:15:00,Tamam oradayım,ONAY,2026-10-07 09:21:25
+280,303,274,HATIRLATMA,WHATSAPP,Yarın saat 09:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-07 09:30:00,Evet onaylıyorum,ONAY,2026-10-07 11:21:36
+281,304,270,HATIRLATMA,WHATSAPP,Yarın saat 10:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-07 10:30:00,,,
+282,305,288,HATIRLATMA,WHATSAPP,Yarın saat 11:00'de Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-07 11:00:00,Tamam,ONAY,2026-10-07 11:01:02
+283,306,63,HATIRLATMA,WHATSAPP,Yarın saat 11:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-07 11:30:00,Evet geleceğim,ONAY,2026-10-07 13:10:30
+284,308,64,HATIRLATMA,WHATSAPP,Yarın saat 13:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-07 13:30:00,İşim çıktı gelemem,IPTAL,2026-10-07 14:24:34
+285,308,64,IPTAL_ONAYI,WHATSAPP,Dahiliye randevunuz iptal edildi.,2026-10-07 14:24:39,,,
+286,310,173,HATIRLATMA,WHATSAPP,Yarın saat 15:30'da Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-07 15:30:00,Kim bu?,BELIRSIZ,2026-10-07 15:32:36
+287,311,73,HATIRLATMA,WHATSAPP,Yarın saat 15:45'te Dahiliye randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-07 15:45:00,"Evet, orada olacağım",ONAY,2026-10-07 16:43:53
+288,313,146,HATIRLATMA,WHATSAPP,Yarın saat 08:30'da Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 08:30:00,"Evet, orada olacağım",ONAY,2026-10-15 09:23:37
+289,314,11,HATIRLATMA,WHATSAPP,Yarın saat 08:45'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 08:45:00,,,
+290,315,243,HATIRLATMA,WEB,Yarın saat 09:30'da Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 09:30:00,,,
+291,316,233,HATIRLATMA,WHATSAPP,Yarın saat 10:00'da Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 10:00:00,Kim bu?,BELIRSIZ,2026-10-15 10:51:31
+292,317,79,HATIRLATMA,WEB,Yarın saat 10:30'da Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 10:30:00,Hayır,IPTAL,2026-10-15 11:45:58
+293,317,79,IPTAL_ONAYI,WEB,Çocuk Sağlığı ve Hastalıkları randevunuz iptal edildi.,2026-10-15 11:46:03,,,
+294,318,186,HATIRLATMA,SMS,Yarın saat 11:30'da Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 11:30:00,,,
+295,319,224,HATIRLATMA,SMS,Yarın saat 13:15'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 13:15:00,,,
+296,320,197,HATIRLATMA,SMS,Yarın saat 13:45'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 13:45:00,,,
+297,321,136,HATIRLATMA,WEB,Yarın saat 14:30'da Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 14:30:00,Evet,ONAY,2026-10-15 15:50:59
+298,322,106,HATIRLATMA,SMS,Yarın saat 14:45'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 14:45:00,Tamam,ONAY,2026-10-15 16:03:21
+299,323,55,HATIRLATMA,WHATSAPP,Yarın saat 15:00'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 15:00:00,Gelmeyeceğim,IPTAL,2026-10-15 15:37:58
+300,323,55,IPTAL_ONAYI,WHATSAPP,Çocuk Sağlığı ve Hastalıkları randevunuz iptal edildi.,2026-10-15 15:38:03,,,
+301,324,218,HATIRLATMA,SMS,Yarın saat 15:15'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 15:15:00,Öğleden sonraya alabilir miyiz?,ERTELEME,2026-10-15 15:32:41
+302,324,218,IPTAL_ONAYI,SMS,Çocuk Sağlığı ve Hastalıkları randevunuz iptal edildi.,2026-10-15 15:32:46,,,
+303,325,35,HATIRLATMA,WHATSAPP,Yarın saat 15:45'te Çocuk Sağlığı ve Hastalıkları randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-15 15:45:00,,,
+304,326,140,BOS_RANDEVU_TEKLIFI,WEB,"19.10.2026 08:00 için Dermatoloji branşında boş randevu oluştu, onaylıyor musunuz?",2026-10-16 17:55:26,,,
+305,327,194,HATIRLATMA,WHATSAPP,Yarın saat 08:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 08:10:00,Emin değilim,BELIRSIZ,2026-10-18 09:41:05
+306,328,78,HATIRLATMA,WHATSAPP,Yarın saat 08:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 08:30:00,Tamamdır gelirim,ONAY,2026-10-18 09:09:52
+307,329,223,HATIRLATMA,WHATSAPP,Yarın saat 08:40'ta Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 08:40:00,Gelirim,ONAY,2026-10-18 09:33:59
+308,330,5,HATIRLATMA,SMS,Yarın saat 08:50'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 08:50:00,Ok geleceğim,ONAY,2026-10-18 09:41:17
+309,331,248,HATIRLATMA,TELEGRAM,Yarın saat 09:00'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 09:00:00,İnşallah geleceğim,ONAY,2026-10-18 09:34:01
+310,332,272,HATIRLATMA,SMS,Yarın saat 09:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 09:10:00,Yetişemem iptal olsun,IPTAL,2026-10-18 09:10:51
+311,332,272,IPTAL_ONAYI,SMS,Dermatoloji randevunuz iptal edildi.,2026-10-18 09:10:56,,,
+312,332,140,BOS_RANDEVU_TEKLIFI,WEB,"19.10.2026 09:10 için Dermatoloji branşında boş randevu oluştu, onaylıyor musunuz?",2026-10-18 09:11:21,,,
+313,333,202,HATIRLATMA,SMS,Yarın saat 09:20'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 09:20:00,Tahlil sonuçlarımı getireyim mi?,SORU,2026-10-18 09:54:06
+314,334,140,HATIRLATMA,WEB,Yarın saat 09:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 09:30:00,Evet geleceğim,ONAY,2026-10-18 10:26:44
+315,336,298,HATIRLATMA,SMS,Yarın saat 10:00'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 10:00:00,"Yarın olmaz, haftaya uygunum",ERTELEME,2026-10-18 11:42:34
+316,336,298,IPTAL_ONAYI,SMS,Dermatoloji randevunuz iptal edildi.,2026-10-18 11:42:39,,,
+317,336,140,BOS_RANDEVU_TEKLIFI,WEB,"19.10.2026 10:00 için Dermatoloji branşında boş randevu oluştu, onaylıyor musunuz?",2026-10-18 11:43:04,Onaylıyorum,ONAY,2026-10-18 12:07:05
+318,338,241,HATIRLATMA,WHATSAPP,Yarın saat 10:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 10:10:00,Lütfen iptal edin,IPTAL,2026-10-18 10:10:40
+319,338,241,IPTAL_ONAYI,WHATSAPP,Dermatoloji randevunuz iptal edildi.,2026-10-18 10:10:45,,,
+320,340,72,HATIRLATMA,WHATSAPP,Yarın saat 10:50'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 10:50:00,,,
+321,341,3,HATIRLATMA,SMS,Yarın saat 11:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 11:10:00,Tamam oradayım,ONAY,2026-10-18 11:25:28
+322,343,86,HATIRLATMA,WHATSAPP,Yarın saat 11:40'ta Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 11:40:00,,,
+323,344,201,HATIRLATMA,WHATSAPP,Yarın saat 11:50'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 11:50:00,,,
+324,345,41,HATIRLATMA,TELEGRAM,Yarın saat 13:00'te Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 13:00:00,Maalesef gelemiyorum,IPTAL,2026-10-18 14:53:43
+325,345,41,IPTAL_ONAYI,TELEGRAM,Dermatoloji randevunuz iptal edildi.,2026-10-18 14:53:48,,,
+326,345,54,BOS_RANDEVU_TEKLIFI,WHATSAPP,"19.10.2026 13:00 için Dermatoloji branşında boş randevu oluştu, onaylıyor musunuz?",2026-10-18 14:54:13,Uygun değilim,IPTAL,2026-10-18 15:11:27
+327,346,28,HATIRLATMA,SMS,Yarın saat 13:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 13:10:00,Kesinlikle geleceğim,ONAY,2026-10-18 13:48:23
+328,347,249,HATIRLATMA,SMS,Yarın saat 13:50'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 13:50:00,Tamam,ONAY,2026-10-18 15:40:37
+329,348,19,HATIRLATMA,WHATSAPP,Yarın saat 14:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 14:10:00,Evet teşekkürler,ONAY,2026-10-18 14:50:14
+330,349,230,HATIRLATMA,WHATSAPP,Yarın saat 14:20'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 14:20:00,Tahlil sonuçlarımı getireyim mi?,SORU,2026-10-18 14:26:27
+331,350,131,HATIRLATMA,WEB,Yarın saat 14:20'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 14:20:00,Geleceğim,ONAY,2026-10-18 15:07:17
+332,351,158,HATIRLATMA,SMS,Yarın saat 14:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 14:30:00,Onaylıyorum,ONAY,2026-10-18 15:13:00
+333,352,208,HATIRLATMA,SMS,Yarın saat 14:40'ta Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 14:40:00,,,
+334,353,21,HATIRLATMA,WHATSAPP,Yarın saat 15:10'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 15:10:00,Gelirim,ONAY,2026-10-18 16:36:04
+335,354,141,HATIRLATMA,WHATSAPP,Yarın saat 15:20'de Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 15:20:00,Tamamdır gelirim,ONAY,2026-10-18 15:29:36
+336,355,91,HATIRLATMA,WHATSAPP,Yarın saat 15:30'da Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 15:30:00,,,
+337,356,224,HATIRLATMA,SMS,Yarın saat 15:40'ta Dermatoloji randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 15:40:00,,,
+338,357,57,HATIRLATMA,SMS,Yarın saat 08:00'de Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 08:00:00,Gelemeyeceğim,IPTAL,2026-10-18 09:51:54
+339,357,57,IPTAL_ONAYI,SMS,Fiziksel Tıp ve Rehabilitasyon randevunuz iptal edildi.,2026-10-18 09:51:59,,,
+340,358,256,BOS_RANDEVU_TEKLIFI,WHATSAPP,"19.10.2026 08:45 için Fiziksel Tıp ve Rehabilitasyon branşında boş randevu oluştu, onaylıyor musunuz?",2026-10-18 07:12:01,Ok geleceğim,ONAY,2026-10-18 07:24:38
+341,359,256,HATIRLATMA,WHATSAPP,Yarın saat 08:45'te Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 08:45:00,,,
+342,360,207,HATIRLATMA,WHATSAPP,Yarın saat 09:15'te Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 09:15:00,"Yarın olmaz, haftaya uygunum",ERTELEME,2026-10-18 10:41:48
+343,360,207,IPTAL_ONAYI,WHATSAPP,Fiziksel Tıp ve Rehabilitasyon randevunuz iptal edildi.,2026-10-18 10:41:53,,,
+344,361,191,HATIRLATMA,TELEGRAM,Yarın saat 09:30'da Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 09:30:00,Randevuyu ileri atın,ERTELEME,2026-10-18 10:39:36
+345,361,191,IPTAL_ONAYI,TELEGRAM,Fiziksel Tıp ve Rehabilitasyon randevunuz iptal edildi.,2026-10-18 10:39:41,,,
+346,362,118,HATIRLATMA,WEB,Yarın saat 09:45'te Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 09:45:00,,,
+347,363,239,HATIRLATMA,TELEGRAM,Yarın saat 10:00'da Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 10:00:00,,,
+348,368,220,HATIRLATMA,WHATSAPP,Yarın saat 13:30'da Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 13:30:00,Geleceğim,ONAY,2026-10-18 14:53:36
+349,369,200,HATIRLATMA,SMS,Yarın saat 14:00'te Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 14:00:00,Onaylıyorum,ONAY,2026-10-18 15:15:47
+350,371,296,HATIRLATMA,WHATSAPP,Yarın saat 14:30'da Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 14:30:00,Olur,ONAY,2026-10-18 14:59:36
+351,373,88,HATIRLATMA,WHATSAPP,Yarın saat 15:00'te Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 15:00:00,,,
+352,374,229,HATIRLATMA,WHATSAPP,Yarın saat 15:15'te Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 15:15:00,,,
+353,375,173,HATIRLATMA,WHATSAPP,Yarın saat 15:30'da Fiziksel Tıp ve Rehabilitasyon randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-10-18 15:30:00,Daha ileri bir tarihe alın,ERTELEME,2026-10-18 15:57:12
+354,375,173,IPTAL_ONAYI,WHATSAPP,Fiziksel Tıp ve Rehabilitasyon randevunuz iptal edildi.,2026-10-18 15:57:17,,,
+355,378,238,HATIRLATMA,WHATSAPP,Yarın saat 08:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 08:30:00,Evet teşekkürler,ONAY,2026-11-01 10:22:27
+356,379,259,HATIRLATMA,WHATSAPP,Yarın saat 09:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 09:30:00,Lütfen iptal edin,IPTAL,2026-11-01 09:50:41
+357,379,259,IPTAL_ONAYI,WHATSAPP,Kadın Hastalıkları ve Doğum randevunuz iptal edildi.,2026-11-01 09:50:46,,,
+358,380,193,HATIRLATMA,WHATSAPP,Yarın saat 09:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 09:45:00,Belki,BELIRSIZ,2026-11-01 11:19:17
+359,381,288,HATIRLATMA,WHATSAPP,Yarın saat 10:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 10:15:00,Evet geleceğim,ONAY,2026-11-01 11:41:08
+360,384,107,HATIRLATMA,WHATSAPP,Yarın saat 11:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 11:30:00,Randevuma geleceğim,ONAY,2026-11-01 12:50:11
+361,385,28,HATIRLATMA,SMS,Yarın saat 11:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 11:45:00,Tamamdır gelirim,ONAY,2026-11-01 12:46:58
+362,388,268,HATIRLATMA,WHATSAPP,Yarın saat 14:00'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 14:00:00,,,
+363,389,135,HATIRLATMA,WHATSAPP,Yarın saat 14:00'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 14:00:00,İnşallah geleceğim,ONAY,2026-11-01 15:08:21
+364,390,59,HATIRLATMA,WHATSAPP,Yarın saat 14:15'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 14:15:00,,,
+365,391,176,HATIRLATMA,SMS,Yarın saat 14:30'da Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 14:30:00,İnşallah geleceğim,ONAY,2026-11-01 15:34:53
+366,392,163,HATIRLATMA,TELEGRAM,Yarın saat 14:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 14:45:00,Maalesef gelemiyorum,IPTAL,2026-11-01 16:38:37
+367,392,163,IPTAL_ONAYI,TELEGRAM,Kadın Hastalıkları ve Doğum randevunuz iptal edildi.,2026-11-01 16:38:42,,,
+368,393,185,HATIRLATMA,SMS,Yarın saat 15:00'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 15:00:00,,,
+369,396,76,HATIRLATMA,SMS,Yarın saat 15:45'te Kadın Hastalıkları ve Doğum randevunuz var. Gelecek misiniz? (Evet / İptal Et),2026-11-01 15:45:00,Tamam,ONAY,2026-11-01 16:46:44
+370,434,154,BOS_RANDEVU_TEKLIFI,WHATSAPP,"13.11.2026 13:15 için Çocuk Sağlığı ve Hastalıkları branşında boş randevu oluştu, onaylıyor musunuz?",2026-11-05 11:55:37,,,

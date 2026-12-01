@@ -1,0 +1,51 @@
+randevu_id,randevu_zamani,hasta_id,ad,soyad,telefon,iletisim_kanali,brans_adi,doktor,hastane_adi,hatirlatma_gonderildi
+397,2026-11-09 08:00:00,24,Benek,Tevetoğlu,05009515702,SMS,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+398,2026-11-09 09:15:00,191,Fenni,Aksu,05006358113,TELEGRAM,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+399,2026-11-09 09:30:00,185,Beray,Duran,05008147706,SMS,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+400,2026-11-09 10:00:00,186,Dorukhan,Zorlu,05008075854,SMS,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+401,2026-11-09 10:45:00,196,Risalet,Yılmaz,05004785687,WHATSAPP,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+402,2026-11-09 11:15:00,278,Gücal,Ülker,05004569244,WHATSAPP,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+403,2026-11-09 11:45:00,160,Yurtseven,Aksu,05006754864,WHATSAPP,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+404,2026-11-09 13:00:00,241,Kınel,Sezgin,05004456272,WHATSAPP,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+405,2026-11-09 13:45:00,207,Uzsoy,Şener,05001022698,WHATSAPP,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+406,2026-11-09 14:00:00,42,Ertan,Yaman,05003679591,TELEGRAM,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+407,2026-11-09 14:15:00,48,Nevsale,Bilgin,05001839607,WHATSAPP,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+408,2026-11-09 15:15:00,281,Mevlüdiye,Ülker,05005752576,WHATSAPP,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+409,2026-11-09 15:30:00,218,Salimet,Durmuş,05001344047,SMS,Ortopedi ve Travmatoloji,Uzm. Dr. Açıkel Tarhan,Odunpazarı Devlet Hastanesi (sentetik),0
+410,2026-11-09 08:20:00,71,Meleknur,Karadeniz,05004418934,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+411,2026-11-09 09:10:00,146,Kibar,Eraslan,05004076817,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+412,2026-11-09 09:40:00,238,Risalet,Yıldırım,05003426900,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+413,2026-11-09 09:50:00,239,Gül,Korutürk,05005271130,TELEGRAM,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+414,2026-11-09 10:00:00,56,Kayagün,Tevetoğlu,05007852574,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+415,2026-11-09 10:10:00,99,Pirahmet,Dumanlı,05008937326,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+416,2026-11-09 10:20:00,183,Sevican,Mansız,05002790237,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+417,2026-11-09 10:30:00,85,Sırriye,Alemdar,05005438436,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+418,2026-11-09 10:50:00,287,Kasim,Tarhan,05000852264,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+419,2026-11-09 11:00:00,205,Talayer,Bilir,05009717032,SMS,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+420,2026-11-09 11:40:00,148,Sevcan,Arslan,05006829332,SMS,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+421,2026-11-09 11:50:00,11,Nevsale,Durdu,05006366205,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+422,2026-11-09 13:30:00,142,Noman,Bilir,05002219824,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+423,2026-11-09 14:00:00,208,Kardelen,Zorlu,05005261415,SMS,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+424,2026-11-09 14:20:00,242,Tüzeer,Bilge,05006640184,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+425,2026-11-09 14:30:00,160,Yurtseven,Aksu,05006754864,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+426,2026-11-09 15:10:00,218,Salimet,Durmuş,05001344047,SMS,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+427,2026-11-09 15:20:00,52,Dilara,Manço,05001065818,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+428,2026-11-09 15:30:00,112,Laze,Ülker,05006693979,WHATSAPP,Dermatoloji,Doç. Dr. Zubeyde Seven,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+429,2026-11-13 09:45:00,24,Benek,Tevetoğlu,05009515702,SMS,Çocuk Sağlığı ve Hastalıkları,Uzm. Dr. Akgöl Yıldırım,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+430,2026-11-13 10:15:00,246,Nursim,Bilge,05005304573,SMS,Çocuk Sağlığı ve Hastalıkları,Uzm. Dr. Akgöl Yıldırım,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+431,2026-11-13 10:45:00,33,Azize,Bilgin,05004137722,SMS,Çocuk Sağlığı ve Hastalıkları,Uzm. Dr. Akgöl Yıldırım,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+432,2026-11-13 11:00:00,221,Faize,Duran,05009983032,WHATSAPP,Çocuk Sağlığı ve Hastalıkları,Uzm. Dr. Akgöl Yıldırım,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+433,2026-11-13 11:30:00,121,Hükümdar,Şafak,05005672134,SMS,Çocuk Sağlığı ve Hastalıkları,Uzm. Dr. Akgöl Yıldırım,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+435,2026-11-13 13:30:00,223,Kanpulat,Zengin,05003946066,WHATSAPP,Çocuk Sağlığı ve Hastalıkları,Uzm. Dr. Akgöl Yıldırım,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+436,2026-11-13 13:45:00,297,Selime,Tarhan,05007412769,WHATSAPP,Çocuk Sağlığı ve Hastalıkları,Uzm. Dr. Akgöl Yıldırım,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+437,2026-11-16 09:00:00,148,Sevcan,Arslan,05006829332,SMS,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+438,2026-11-16 09:15:00,160,Yurtseven,Aksu,05006754864,WHATSAPP,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+439,2026-11-16 10:00:00,175,Kader,Bilir,05007434500,SMS,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+440,2026-11-16 10:30:00,259,Zehranur,Şama,05001154126,WHATSAPP,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+441,2026-11-16 10:45:00,190,Hezniye,Arsoy,05002762152,SMS,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+442,2026-11-16 11:00:00,21,Niğmet,Ergül,05004491946,WHATSAPP,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+443,2026-11-16 11:45:00,107,Aşhan,Bilgin,05007099076,WHATSAPP,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+444,2026-11-16 13:15:00,95,Gülper,Demirel,05001321324,WHATSAPP,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+445,2026-11-16 13:45:00,113,Sırriye,Bilir,05006264956,TELEGRAM,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+446,2026-11-16 14:45:00,198,Çevregül,Hançer,05009324245,WHATSAPP,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
+447,2026-11-16 15:15:00,71,Meleknur,Karadeniz,05004418934,WHATSAPP,Kadın Hastalıkları ve Doğum,Uzm. Dr. Büşranur Bilir,Tepebaşı Eğitim ve Araştırma Hastanesi (sentetik),0
