@@ -1,6 +1,6 @@
 # MHRS Akıllı Otomasyon — Modül 2: Akıllı Semptom Analizi ve Poliklinik Yönlendirme (AI Triyaj)
 
-Bu belge, **Yapay Zekâ Destekli Otomasyon Sistemleri** dersi kapsamında **2. Grup** tarafından geliştirilen **Akıllı Semptom Analizi ve Poliklinik Yönlendirme (AI Triyaj)** modülünün kapsamını, 1. Grup ([`Xaena53/mhrs-veri`](https://github.com/Xaena53/mhrs-veri) · [Modül 1 README](docs/MODUL_1_README.md)) altyapısıyla entegrasyonunu, yapılan ek geliştirmeleri, doğrulama sonuçlarını ve çalıştırma adımlarını özetler
+Bu belge, **Yapay Zekâ Destekli Otomasyon Sistemleri** dersi kapsamında **2. Grup** tarafından geliştirilen **Akıllı Semptom Analizi ve Poliklinik Yönlendirme (AI Triyaj)** modülünün kapsamını, 1. Grup ([`Xaena53/mhrs-veri`](https://github.com/Xaena53/mhrs-veri) · [Modül 1 README](docs/MODUL_1_README.md)) altyapısıyla entegrasyonunu, yapılan ek geliştirmeleri, doğrulama sonuçlarını ve çalıştırma adımlarını özetler.
 
 ---
 
